@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: CLI handler (last modified: 2026.08.18).
+ * This file: CLI handler (last modified: 2026.11.26).
  */
 
 namespace phpMussel\CLI;
@@ -18,7 +18,7 @@ class CLI
     /**
      * @var string phpMussel CLI version number (SemVer).
      */
-    public $CLIVersion = '3.5.0';
+    public $CLIVersion = '3.6.2';
 
     /**
      * @var \phpMussel\Core\Loader The instantiated loader object.
