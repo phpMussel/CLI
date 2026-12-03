@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: CLI handler (last modified: 2026.11.26).
+ * This file: CLI handler (last modified: 2026.11.29).
  */
 
 namespace phpMussel\CLI;
@@ -94,7 +94,7 @@ class CLI
         while (true) {
             /** Set CLI process title. */
             if (\function_exists('cli_set_process_title')) {
-                cli_set_process_title($this->Loader->ScriptIdent);
+                \cli_set_process_title($this->Loader->ScriptIdent);
             }
 
             /** Echo the CLI-mode prompt. */
@@ -105,7 +105,7 @@ class CLI
 
             /** Set CLI process title with "working" notice. */
             if (\function_exists('cli_set_process_title')) {
-                cli_set_process_title($this->Loader->ScriptIdent . ' - ' . $this->Loader->L10N->getString('In progress') . '...');
+                \cli_set_process_title($this->Loader->ScriptIdent . ' - ' . $this->Loader->L10N->getString('In progress') . '...');
             }
 
             /** Fetch the command. */

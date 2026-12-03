@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2025.03.30).
+# This file: Chinese language data (last modified: 2026.11.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -26,107 +26,109 @@
 
 cli_ln2:
  zh-Hans: |
-  谢谢对于使用phpMussel，一个PHP脚本旨在检测木马，病毒，恶意软件，
-  和其他威胁在文件上传到您的系统随地这个脚本是叫，
-  根据ClamAV的签名和其他签名。
+  感谢您使用 phpMussel。这是一个 PHP 脚本，旨在检测上传到您系统的
+  文件中的木马、病毒、恶意软件及其他威胁，无论脚本挂接到何处，
+  均基于 ClamAV 及其他来源的特征码。
                                       ~ ~ ~
-  PHPMUSSEL版权2013和此后GNU/GPLv.2通过Caleb M （Maikuolan）。
+  PHPMUSSEL 版权所有 © 2013 年及以后，GNU/GPLv2，作者：Caleb M（Maikuolan）。
                                       ~ ~ ~
  zh-Hant: |
-  謝謝對於使用phpMussel，一個PHP腳本旨在檢測木馬，病毒，惡意軟體，
-  和其他威脅在檔案上傳到您的系統隨地這個腳本是叫，
-  根據ClamAV的簽名和其他簽名。
+  感謝您使用 phpMussel。這是一個 PHP 腳本，旨在檢測上傳到您系統的
+  檔案中的木馬、病毒、惡意軟體及其他威脅，無論腳本掛接到何處，
+  均基於 ClamAV 及其他來源的特徵碼。
                                       ~ ~ ~
-  PHPMUSSEL版權2013和此後GNU/GPLv.2通過Caleb M （Maikuolan）。
+  PHPMUSSEL 版權所有 © 2013 年及以後，GNU/GPLv2，作者：Caleb M（Maikuolan）。
                                       ~ ~ ~
 cli_ln3:
  zh-Hans: |
-  目前经营phpMussel在CLI模式（命令行界面）。扫描一个文件或文件夹，键入“scan”，
-  其次是名的文件或文件夹您想phpMussel扫描然后按Enter键。
-  键入“c”然后按Enter键对于CLI模式命令名单。键入“q”然后按Enter键对于戒烟。
+  目前正在以 CLI 模式（命令行界面）运行 phpMussel。要扫描文件或目录，
+  请输入"scan"，后跟您希望 phpMussel 扫描的文件或目录名称，然后按
+  Enter 键；输入"c"并按 Enter 键可查看 CLI 模式命令列表；输入"q"
+  并按 Enter 键退出。
  zh-Hant: |
-  目前經營phpMussel在CLI模式（命令行界面）。掃描一個檔案或檔案夾，鍵入『scan』，
-  其次是名的檔案或檔案夾您想phpMussel掃描然後按Enter鍵。
-  鍵入『c』然後按Enter鍵對於CLI模式命令名單。鍵入『q』然後按Enter鍵對於戒菸。
-%s is not a file or directory: {"zh-Hans": "%s不是文件或文件夹。", "zh-Hant": "%s不是檔案或檔案夾。"}
+  目前正在以 CLI 模式（命令列介面）執行 phpMussel。要掃描檔案或目錄，
+  請輸入「scan」，後跟您希望 phpMussel 掃描的檔案或目錄名稱，然後按
+  Enter 鍵；輸入「c」並按 Enter 鍵可檢視 CLI 模式命令清單；輸入「q」
+  並按 Enter 鍵結束。
+%s is not a file or directory: {"zh-Hans": "%s 不是文件或目录。", "zh-Hant": "%s 不是檔案或目錄。"}
 Entropy: "熵："
 Filename: {"zh-Hans": "文件名：", "zh-Hant": "檔案名稱："}
-I don_t understand that command, sorry: {"zh-Hans": "我不明白的命令，对不起。", "zh-Hant": "我不明白的命令，對不起。"}
+I don_t understand that command, sorry: {"zh-Hans": "抱歉，我不明白该命令。", "zh-Hant": "抱歉，我不明白該命令。"}
 In progress: {"zh-Hans": "进行中", "zh-Hant": "進行中"}
-Invalid URL: {"zh-Hans": "无效的网址！", "zh-Hant": "無效的網址！"}
+Invalid URL: {"zh-Hans": "URL 无效！", "zh-Hant": "URL 無效！"}
 Last modified: {"zh-Hans": "最后修改时间：", "zh-Hant": "最後修改時間："}
-Not a valid PE file: {"zh-Hans": "不PE文件！", "zh-Hant": "不PE檔案！"}
-PE Sections: "PE部分:"
-Specified algorithm isn_t supported: "指定的算法不支持。"
-YOUR SIGNATURE NAME: {"zh-Hans": "签名名称", "zh-Hant": "簽名名稱"}
+Not a valid PE file: {"zh-Hans": "不是有效的 PE 文件！", "zh-Hant": "不是有效的 PE 檔案！"}
+PE Sections: {"zh-Hans": "PE 区段：", "zh-Hant": "PE 區段："}
+Specified algorithm isn_t supported: {"zh-Hans": "不支持指定的算法。", "zh-Hant": "不支援指定的演算法。"}
+YOUR SIGNATURE NAME: {"zh-Hans": "您的特征码名称", "zh-Hant": "您的特徵碼名稱"}
 cli_commands:
  zh-Hans: |
-  q | quit | exit — 戒烟CLI模式。
+  q | quit | exit — 退出 CLI。
 
-  hash_file:[算法] [文件名] — 生成哈希签名从文件。
+  hash_file:[算法] [文件名] — 从文件生成哈希特征码。
 
-  hash:[算法] [数据] — 生成哈希签名从数据。
-  例子： >> hash:crc32b Hello World
-         4a17b156:11:签名名称
+  hash:[算法] [字符串] — 从字符串生成哈希特征码。
+  示例： >> hash:crc32b Hello World
+         4a17b156:11:您的特征码名称
 
   a | algo — 列出所有支持的算法。
 
-  hex_encode [数据] — 兑换从二进制数据至十六进制。
-  例子： >> hex_encode Hello World
+  (x | hex_encode) [字符串] — 将二进制字符串转换为十六进制。
+  示例： >> hex_encode Hello World
          48656c6c6f20576f726c64
 
-  hex_decode [数据] — 兑换从十六进制二进制数据至。
+  hex_decode [字符串] — 将十六进制转换为二进制字符串。
 
-  (b | base64_encode) [数据] — 兑换从二进制数据至基地64数据。
+  (b | base64_encode) [字符串] — 将二进制字符串转换为 base64 字符串。
 
-  base64_decode [数据] — 兑换从基地64数据至二进制数据。
+  base64_decode [字符串] — 将 base64 字符串转换为二进制字符串。
 
-  pe_meta [文件名] — 从PE文件中提取元数据。
+  pe_meta [文件名] — 从 PE 文件中提取元数据。
 
-  (u | url_sig) [数据] — 生成URL扫描器签名。
+  (u | url_sig) [字符串] — 生成 URL 扫描器特征码。
 
-  (s | scan) [文件名] — 扫描文件或文件夹。
+  (s | scan) [文件名或目录名] — 扫描文件或目录。
 
-  (s | scan) [文件名] --xx
-  — 使用附加选项扫描文件或文件夹。
+  (s | scan) [文件名或目录名] --xx
+  — 使用附加选项扫描文件或目录。
     --wc — 扫描但不缓存结果。
-    --sf — 打印开关文件设置的变量。
+    --sf — 打印由开关文件设置的变量。
 
-  i [文件名] — 获取有关文件的信息。
+  i [文件名或目录名] — 获取有关文件的信息。
 
   c — 打印此命令列表。
  zh-Hant: |
-  q | quit | exit — 戒菸CLI模式。
+  q | quit | exit — 結束 CLI。
 
-  hash_file:[算法] [檔案名稱] — 生成哈希簽名從檔案。
+  hash_file:[演算法] [檔案名稱] — 從檔案產生雜湊特徵碼。
 
-  hash:[算法] [數據] — 生成哈希簽名從數據。
-  例子： >> hash:crc32b Hello World
-         4a17b156:11:簽名名稱
+  hash:[演算法] [字串] — 從字串產生雜湊特徵碼。
+  示例： >> hash:crc32b Hello World
+         4a17b156:11:您的特徵碼名稱
 
-  a | algo — 列出所有支持的算法。
+  a | algo — 列出所有支援的演算法。
 
-  hex_encode [數據] — 兌換從二進制數據至十六進制。
-  例子： >> hex_encode Hello World
+  (x | hex_encode) [字串] — 將二進位字串轉換為十六進位。
+  示例： >> hex_encode Hello World
          48656c6c6f20576f726c64
 
-  hex_decode [數據] — 兌換從十六進制二進制數據至。
+  hex_decode [字串] — 將十六進位轉換為二進位字串。
 
-  (b | base64_encode) [數據] — 兌換從二進制數據至基地64數據。
+  (b | base64_encode) [字串] — 將二進位字串轉換為 base64 字串。
 
-  base64_decode [數據] — 兌換從基地64數據至二進制數據。
+  base64_decode [字串] — 將 base64 字串轉換為二進位字串。
 
-  pe_meta [檔案名稱] — 從PE檔案中提取元數據。
+  pe_meta [檔案名稱] — 從 PE 檔案中擷取中繼資料。
 
-  (u | url_sig) [數據] — 生成URL掃描器簽名。
+  (u | url_sig) [字串] — 產生 URL 掃描器特徵碼。
 
-  (s | scan) [檔案名稱] — 掃描檔案或檔案夾。
+  (s | scan) [檔案名稱或目錄名稱] — 掃描檔案或目錄。
 
-  (s | scan) [檔案名稱] --xx
-  — 使用附加選項掃描檔案或檔案夾。
+  (s | scan) [檔案名稱或目錄名稱] --xx
+  — 使用附加選項掃描檔案或目錄。
     --wc — 掃描但不快取結果。
-    --sf — 列印開關檔案設定的變數。
+    --sf — 列印由開關檔案設定的變數。
 
-  i [檔案名稱] — 取得有關檔案的資訊。
+  i [檔案名稱或目錄名稱] — 取得有關檔案的資訊。
 
-  c — 打印此命令列表。
+  c — 列印此命令清單。
