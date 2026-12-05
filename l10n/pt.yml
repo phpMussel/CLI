@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.02).
+# This file: Portuguese language data (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -41,7 +41,9 @@ cli_ln3: |
  Digitá "q" e pressione Enter para sair.
 %s is not a file or directory: "%s não é um arquivo ou diretório."
 Entropy: "Entropia:"
-Filename: "Nome do arquivo:"
+Filename:
+ pt-BR: "Nome do arquivo:"
+ pt-PT: "Nome do ficheiro:"
 I don_t understand that command, sorry: "Eu não entendo esse comando, desculpe."
 In progress: "Em processo"
 Invalid URL: "URL inválido!"
