@@ -34,7 +34,7 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Prior to phpMussel v3, the "phpMussel Co
 
 - [2023.09.04]: Added colouration to phpMussel's CLI mode. Added L10N for Afrikaans and Romanian.
 
-### 3.2.1
+### v3.2.1
 
 - [2022.11.22]: Maintenance release.
 
@@ -75,3 +75,7 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Prior to phpMussel v3, the "phpMussel Co
 ### v3.6.1
 
 - [2026.11.08]: Added PHP 8.6 to workflows.
+
+### v3.6.2
+
+- [2026.12.07]: Maintenance release.
