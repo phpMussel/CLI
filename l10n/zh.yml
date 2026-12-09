@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.11.30).
+# This file: Chinese language data (last modified: 2026.12.09).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -33,8 +33,8 @@ cli_ln2:
   PHPMUSSEL 版权所有 © 2013 年及以后，GNU/GPLv2，作者：Caleb M（Maikuolan）。
                                       ~ ~ ~
  zh-Hant: |
-  感謝您使用 phpMussel。這是一個 PHP 腳本，旨在檢測上傳到您系統的
-  檔案中的木馬、病毒、惡意軟體及其他威脅，無論腳本掛接到何處，
+  感謝您使用 phpMussel。這是一個 PHP 指令碼，旨在檢測上傳到您系統的
+  檔案中的木馬、病毒、惡意軟體及其他威脅，無論指令碼掛接到何處，
   均基於 ClamAV 及其他來源的特徵碼。
                                       ~ ~ ~
   PHPMUSSEL 版權所有 © 2013 年及以後，GNU/GPLv2，作者：Caleb M（Maikuolan）。
