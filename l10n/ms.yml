@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Malay language data (last modified: 2026.12.16).
+# This file: Malay language data (last modified: 2026.12.22).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -26,9 +26,9 @@
 
 cli_ln2: |
  Terima kasih untuk menggunakan phpMussel, skrip PHP direka untuk mengesan
- trojan, virus, perisian hasad, dan ancaman lain dalam fail dimuat naik ke
- sistem anda dimana sahaja skrip disambungkan, berdasarkan tandatangan dari
- ClamAV dan lain-lain.
+ trojan, virus, perisian hasad, dan ancaman lain di dalam fail-fail yang dimuat
+ naik ke sistem anda, di mana sahaja skrip tersebut disambungkan, berdasarkan
+ tandatangan dari ClamAV dan lain-lain.
                                      ~ ~ ~
  PHPMUSSEL HAK CIPTA 2013 dan seterusnya GNU/GPLv2 oleh Caleb M (Maikuolan).
                                      ~ ~ ~

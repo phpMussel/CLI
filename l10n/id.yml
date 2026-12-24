@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Indonesian language data (last modified: 2026.12.16).
+# This file: Indonesian language data (last modified: 2026.12.24).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -27,7 +27,7 @@
 cli_ln2: |
  Terima kasih untuk menggunakan phpMussel, sebuah skrip php di-design untuk
  mendeteksi trojan, virus, dan serangan lainnya dalam file diupload ke
- system Anda dimana saja skrip dikaitkan, berdasarkan tanda tangan dari
+ system Anda di mana saja skrip dikaitkan, berdasarkan tanda tangan dari
  ClamAV dan lain-lain.
                                      ~ ~ ~
  PHPMUSSEL HAK CIPTA 2013 dan di atas GNU/GPL V.2 oleh Caleb M (Maikuolan).
@@ -60,17 +60,17 @@ cli_commands: |
 
  a | algo — Daftar semua algoritma yang didukung.
 
- (x | hex_encode) [string] — Mengkonversi string biner ke heksadesimal.
+ (x | hex_encode) [string] — Mengonversi string biner ke heksadesimal.
  Contoh: >> hex_encode Hello World
          48656c6c6f20576f726c64
 
- hex_decode [string] — Mengkonversi heksadesimal ke string biner.
+ hex_decode [string] — Mengonversi heksadesimal ke string biner.
 
  (b | base64_encode) [string]
- — Mengkonversi string biner ke string base64.
+ — Mengonversi string biner ke string base64.
 
  base64_decode [string]
- — Mengkonversi string base64 ke string biner.
+ — Mengonversi string base64 ke string biner.
 
  pe_meta [nama file] — Ekstrak metadata dari file PE.
 
