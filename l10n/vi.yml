@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Vietnamese language data (last modified: 2026.12.16).
+# This file: Vietnamese language data (last modified: 2026.12.25).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -51,9 +51,9 @@ YOUR SIGNATURE NAME: "TÊN-CHỮ-KÝ"
 cli_commands: |
  q | quit | exit — Thoát ra CLI.
 
- hash_file:[algo] [tên của tập tin] — Phát ra mã chử ký từ tập tin.
+ hash_file:[algo] [tên của tập tin] — Phát ra mã chữ ký từ tập tin.
 
- hash:[algo] [dây] — Phát ra mã chử ký từ dây.
+ hash:[algo] [dây] — Phát ra mã chữ ký từ dây.
  Thí dụ: >> hash:crc32b Hello World
          4a17b156:11:TÊN-CHỮ-KÝ
 
