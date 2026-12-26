@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Marathi language data (last modified: 2026.12.16).
+# This file: Marathi language data (last modified: 2026.12.26).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -33,26 +33,26 @@ cli_ln2: |
  PHPMUSSEL कॉपीराइट 2013 आणि त्यानंतर GNU/GPLv2 by Caleb M (Maikuolan) द्वारे.
                                      ~ ~ ~
 cli_ln3: |
- सध्या phpMussel CLI मोडमध्ये (कमांड लाइन इंटरफेस) चालवत आहे. फाइल किंवा
- निर्देशिका स्कॅन करण्यासाठी, "scan" टाइप करा, नंतर phpMussel ला ज्या फाइल
+ सध्या phpMussel CLI मोडमध्ये (कमांड लाइन इंटरफेस) चालवत आहे. फाईल किंवा
+ निर्देशिका स्कॅन करण्यासाठी, "scan" टाइप करा, नंतर phpMussel ला ज्या फाईल
  किंवा निर्देशिकाला स्कॅन करायचे आहे त्याचे नाव टाइप करा आणि एंटर दाबा.
  CLI मोड कमांडची यादी पाहण्यासाठी "c" टाइप करा आणि एंटर दाबा; बाहेर
  पडण्यासाठी "q" टाइप करा आणि एंटर दाबा.
-%s is not a file or directory: "%s ही फाइल किंवा निर्देशिका नाही."
+%s is not a file or directory: "%s ही फाईल किंवा निर्देशिका नाही."
 Entropy: "एन्ट्रॉपी:"
-Filename: "फाइलचे नाव:"
+Filename: "फाईलचे नाव:"
 I don_t understand that command, sorry: "मला ती आज्ञा समजली नाही, माफ करा."
 In progress: "प्रगतीपथावर आहे"
 Invalid URL: "वैध URL नाही!"
 Last modified: "शेवटचे सुधारित:"
-Not a valid PE file: "वैध PE फाइल नाही!"
+Not a valid PE file: "वैध PE फाईल नाही!"
 PE Sections: "PE विभाग:"
 Specified algorithm isn_t supported: "निर्दिष्ट अल्गोरिदम समर्थित नाही."
 YOUR SIGNATURE NAME: "तुमच्या-स्वाक्षरीचे-नाव"
 cli_commands: |
  q | quit | exit — CLI सोडा.
 
- hash_file:[अल्गोरिदम] [फाइलनाव] — फायलींमधून हॅश स्वाक्षरी तयार करा.
+ hash_file:[अल्गोरिदम] [फाईलनाव] — फायलींमधून हॅश स्वाक्षरी तयार करा.
 
  hash:[अल्गोरिदम] [स्ट्रिंग] — स्ट्रिंगमधून हॅश स्वाक्षरी जनरेट करा.
  Example: >> hash:crc32b Hello World
@@ -70,17 +70,17 @@ cli_commands: |
 
  base64_decode [स्ट्रिंग] — बेस६४ स्ट्रिंग बायनरी स्ट्रिंगमध्ये रूपांतरित करा.
 
- pe_meta [फाइलनाव] — PE फाइलमधून मेटाडेटा काढा.
+ pe_meta [फाईलनाव] — PE फाईलमधून मेटाडेटा काढा.
 
  (u | url_sig) [स्ट्रिंग] — URL स्कॅनर स्वाक्षऱ्या तयार करा.
 
- (s | scan) [फाइल किंवा निर्देशिकेचे नाव] — फाइल किंवा निर्देशिका स्कॅन करा.
+ (s | scan) [फाईल किंवा निर्देशिकेचे नाव] — फाईल किंवा निर्देशिका स्कॅन करा.
 
- (s | scan) [फाइल किंवा निर्देशिकेचे नाव] --xx
- — अतिरिक्त पर्याय वापरून फाइल किंवा निर्देशिका स्कॅन करा.
+ (s | scan) [फाईल किंवा निर्देशिकेचे नाव] --xx
+ — अतिरिक्त पर्याय वापरून फाईल किंवा निर्देशिका स्कॅन करा.
    --wc — निकाल कॅश न करता स्कॅन करा.
-   --sf — स्विच फाइलने सेट केलेले व्हेरिएबल्स प्रिंट करा.
+   --sf — स्विच फाईलने सेट केलेले व्हेरिएबल्स प्रिंट करा.
 
- i [फाइल किंवा निर्देशिकेचे नाव] — फायलींबद्दल माहिती मिळवा.
+ i [फाईल किंवा निर्देशिकेचे नाव] — फायलींबद्दल माहिती मिळवा.
 
  c — ही कमांड लिस्ट प्रिंट करा.
