@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.12.16).
+# This file: Portuguese language data (last modified: 2027.01.02).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -30,8 +30,7 @@ cli_ln2: |
  o seu sistema onde quer que o script é enganchado, baseado no assinaturas
  do ClamAV e outros.
                                      ~ ~ ~
- PHPMUSSEL COPYRIGHT 2013 e além GNU/GPL V.2 através do Caleb M
- (Maikuolan).
+ PHPMUSSEL DIREITOS AUTORAIS 2013 e além GNU/GPLv2 por Caleb M (Maikuolan).
                                      ~ ~ ~
 cli_ln3: |
  Correntemente execução phpMussel em CLI modo (comando linha interface).
